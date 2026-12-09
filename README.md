@@ -38,25 +38,33 @@ I'm an Informatics student at **UPN "Veteran" Jawa Timur** who enjoys turning id
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <b>Frontend</b><br/><br/>
+      <b>Languages</b><br/><br/>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css&theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css&theme=light">
-        <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css&theme=dark" alt="Frontend Tech"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,python,java,php,cpp,html,css&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,python,java,php,cpp,html,css&theme=light">
+        <img src="https://skillicons.dev/icons?i=js,ts,python,java,php,cpp,html,css&theme=dark" alt="Programming Languages"/>
       </picture>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"/>
     </td>
     <td width="50%" align="center" valign="top">
-      <b>Backend</b><br/><br/>
+      <b>Frameworks &amp; Libraries</b><br/><br/>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,python,nodejs,express,php&theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,python,nodejs,express,php&theme=light">
-        <img src="https://skillicons.dev/icons?i=fastapi,python,nodejs,express,php&theme=dark" alt="Backend Tech"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi&theme=light">
+        <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi&theme=dark" alt="Frameworks and Libraries"/>
       </picture>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <b>AI &amp; LLM</b><br/><br/>
+      <b>AI &amp; ML</b><br/><br/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=light">
+        <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="PyTorch and TensorFlow"/>
+      </picture>
+      <br/><br/>
       <img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
       <img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector"/>
       <img src="https://img.shields.io/badge/RAG%20Pipelines-0ea5e9?style=for-the-badge" alt="RAG Pipelines"/>
@@ -64,9 +72,9 @@ I'm an Informatics student at **UPN "Veteran" Jawa Timur** who enjoys turning id
     <td width="50%" align="center" valign="top">
       <b>Databases &amp; DevOps</b><br/><br/>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,github,vscode&theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,github,vscode&theme=light">
-        <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,github,vscode&theme=dark" alt="Databases and DevOps"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github,vscode&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github,vscode&theme=light">
+        <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github,vscode&theme=dark" alt="Databases and DevOps"/>
       </picture>
     </td>
   </tr>
